@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2025-04-20 22:46+0200\n"
-"PO-Revision-Date: 2026-12-20 17:17+0000\n"
+"PO-Revision-Date: 2026-12-20 17:18+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language: sv_SE\n"
@@ -58,7 +58,7 @@ msgstr ""
 "{command}"
 
 #: normcap/gui/constants.py:80
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid ""
 "<h3>'{application}' is missing the permission for 'Screen "
 "Recording'.</h3><p>Grant it via 'System Settings' → '<a "
