@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2025-04-20 22:46+0200\n"
-"PO-Revision-Date: 2026-12-20 17:18+0000\n"
-"Last-Translator: Daniel Nylander "
-"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-22 05:51+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 "
+"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language: sv_SE\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/normcap/ui/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -58,7 +58,7 @@ msgstr ""
 "{command}"
 
 #: normcap/gui/constants.py:80
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid ""
 "<h3>'{application}' is missing the permission for 'Screen "
 "Recording'.</h3><p>Grant it via 'System Settings' → '<a "
@@ -66,7 +66,7 @@ msgid ""
 " & Security'</a>.</p>"
 msgstr ""
 "<h3>”{application}” saknar behörighet för ”Skärminspelning”.</h3><p>Bevilja "
-"den via ”Systeminställningar” → ”<a>Integritet och säkerhet</a>”.</p>"
+"den via ”Systeminställningar” → <a>Integritet och säkerhet'</a>.</p>"
 
 #. Generic error message when any download failed.
 #: normcap/gui/downloader.py:59
