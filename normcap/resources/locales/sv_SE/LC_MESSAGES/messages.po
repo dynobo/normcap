@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2025-04-20 22:46+0200\n"
-"PO-Revision-Date: 2025-04-12 15:36+0000\n"
-"Last-Translator: dynobo <dynobo@mailbox.org>\n"
+"PO-Revision-Date: 2026-12-22 05:51+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 "
+"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language: sv_SE\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/normcap/ui/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -17,10 +18,11 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.17.0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: normcap/gui/constants.py:38
 msgid "<h3>NormCap is missing the permission for screen capture.</h3>"
-msgstr ""
+msgstr "<h3>NormCap saknar behörighet att ta skärmbilder.</h3>"
 
 #: normcap/gui/constants.py:44
 #, python-brace-format
@@ -28,6 +30,8 @@ msgid ""
 "<small>If this doesn't resolve the issue, please <a "
 "href='{issues_url}'>report it as a bug</a> on GitHub.</small>"
 msgstr ""
+"<small>Om detta inte löser problemet, <a href=\"{issues_url}\">rapportera "
+"det som ett fel</a> på GitHub.</small>"
 
 #: normcap/gui/constants.py:53
 #, python-brace-format
@@ -38,6 +42,11 @@ msgid ""
 "permissions for <b><u>all</u></b> applications by running the following "
 "command in a terminal:</p>{command}"
 msgstr ""
+"{headline}<p>När du startar NormCap första gången bör du få en fråga om "
+"behörighet att ta eller dela en skärmbild.</p><p>Om du nekade behörigheten "
+"eller om frågan inte visades kan du försöka återställa "
+"skärmbildsbehörigheterna för <b><u>alla</u></b> program genom att köra "
+"följande kommando i en terminal:</p>{command}"
 
 #: normcap/gui/constants.py:71
 #, python-brace-format
@@ -45,6 +54,8 @@ msgid ""
 "{headline}<p>Grant it by running the following command in a "
 "terminal:</p>{command}"
 msgstr ""
+"{headline}<p>Bevilja den genom att köra följande kommando i en terminal:</p>"
+"{command}"
 
 #: normcap/gui/constants.py:80
 #, python-brace-format
@@ -54,6 +65,8 @@ msgid ""
 "href='x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture'>Privacy"
 " & Security'</a>.</p>"
 msgstr ""
+"<h3>”{application}” saknar behörighet för ”Skärminspelning”.</h3><p>Bevilja "
+"den via ”Systeminställningar” → <a>Integritet och säkerhet'</a>.</p>"
 
 #. Generic error message when any download failed.
 #: normcap/gui/downloader.py:59
@@ -217,14 +230,13 @@ msgstr "Inställningar"
 
 #. Section title in Main Menu
 #: normcap/gui/menu_button.py:206
-#, fuzzy
 msgid "Detection"
-msgstr "2. Vänta på identifiering"
+msgstr "Identifiering"
 
 #. Section title in Main Menu
 #: normcap/gui/menu_button.py:210
 msgid "Post-processing"
-msgstr ""
+msgstr "Efterbehandling"
 
 #. Section title in Main Menu
 #: normcap/gui/menu_button.py:214
@@ -278,12 +290,10 @@ msgstr ""
 
 #. Entry in main menu's 'Detection' section
 #: normcap/gui/menu_button.py:288
-#, fuzzy
 msgid "Parse text"
-msgstr "analysera"
+msgstr "Tolka text"
 
 #: normcap/gui/menu_button.py:295
-#, fuzzy
 msgid ""
 "Tries to determine the text's type (e.g. line,\n"
 "paragraph, URL, email) and formats the output\n"
@@ -291,31 +301,34 @@ msgid ""
 "Turn it off to return the text exactly as detected\n"
 "by the Optical Character Recognition Software."
 msgstr ""
-"Försöker bestämma textens typ (t.ex. rad,\n"
-"stycke, URL, e-post) och formaterar utdata \n"
+"Försöker avgöra vilken typ texten har (t.ex. rad,\n"
+"stycke, URL eller e-postadress) och formaterar resultatet\n"
 "därefter.\n"
-"Om resultatet är oväntat, prova raw-läge istället."
+"Stäng av detta för att få tillbaka texten exakt som den identifierades\n"
+"av programmet för optisk teckenigenkänning."
 
 #: normcap/gui/menu_button.py:309
-#, fuzzy
 msgid "Text"
-msgstr "Avsluta"
+msgstr "Text"
 
 #. Tooltip of main menu's 'Text' entry. Use <56 chars p. line.
 #: normcap/gui/menu_button.py:314
 msgid "Tries to detect text in the selected region using OCR."
-msgstr ""
+msgstr "Försöker identifiera text i det valda området med OCR."
 
 #. Entry in main menu's 'Detection' section
 #: normcap/gui/menu_button.py:318
 msgid "QR && Barcodes"
-msgstr ""
+msgstr "QR &amp;&amp; streckkoder"
 
 #: normcap/gui/menu_button.py:325
 msgid ""
 "Detects Barcodes and QR codes. If one or more codes are found,\n"
 "text detection (OCR) is skipped and only the codes' data is returned."
 msgstr ""
+"Identifierar streckkoder och QR-koder. Om en eller flera koder hittas,\n"
+"hoppar programmet över textigenkänningen (OCR) och returnerar bara kodernas "
+"data."
 
 #. Entry in main menu's 'Languages' section. Shown in prebuilt package.
 #: normcap/gui/menu_button.py:353
@@ -324,7 +337,6 @@ msgstr "lägg till/ta bort …"
 
 #. Entry in main menu's 'Languages' section. Shown in Python package.
 #: normcap/gui/menu_button.py:357
-#, fuzzy
 msgid "… need more?"
 msgstr "… behöver du mer?"
 
@@ -379,8 +391,8 @@ msgstr "Avsluta NormCap, eller minimera till systemfältet (om aktiverat)."
 #, python-brace-format
 msgid "1 QR code detected"
 msgid_plural "{count} QR codes detected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "1 QR-kod identifierad"
+msgstr[1] "{count} QR-koder identifierade"
 
 #. Notification title.
 #. Do NOT translate the variables in curly brackets "{some_variable}"!
@@ -388,17 +400,17 @@ msgstr[1] ""
 #, python-brace-format
 msgid "1 barcode detected"
 msgid_plural "{count} barcodes detected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "1 streckkod identifierad"
+msgstr[1] "{count} streckkoder identifierade"
 
 #. Notification title.
 #. Do NOT translate the variables in curly brackets "{some_variable}"!
 #: normcap/gui/notification.py:43
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "1 code detected"
 msgid_plural "{count} codes detected"
-msgstr[0] "1 ord inläst"
-msgstr[1] "{count} ord identifierade"
+msgstr[0] "1 kod identifierad"
+msgstr[1] "{count} koder identifierade"
 
 #. Notification title.
 #. Do NOT translate the variables in curly brackets "{some_variable}"!
@@ -467,37 +479,37 @@ msgstr "Försök igen."
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:241
 msgid "Compose Email"
-msgstr ""
+msgstr "Skriv e-post"
 
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:244
 msgid "Call Number"
-msgstr ""
+msgstr "Ring nummer"
 
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:247
 msgid "Open in Browser"
-msgstr ""
+msgstr "Öppna i webbläsaren"
 
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:250
 msgid "Import to Adressbook"
-msgstr ""
+msgstr "Importera till adressboken"
 
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:253
 msgid "Import to Calendar"
-msgstr ""
+msgstr "Importera till kalendern"
 
 #. Button text of notification action in Linux.
 #: normcap/gui/notification.py:256
 msgid "Open in Editor"
-msgstr ""
+msgstr "Öppna i redigeraren"
 
 #. Permission dialog window title
 #: normcap/gui/permissions.py:23
 msgid "NormCap - Missing Permissions!"
-msgstr ""
+msgstr "NormCap – behörigheter saknas!"
 
 #. Permission dialog button
 #. Tray menu entry for exiting NormCap completely.
