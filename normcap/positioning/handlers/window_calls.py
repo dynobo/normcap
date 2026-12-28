@@ -1,6 +1,5 @@
 import json
 import logging
-import os
 
 from jeepney.io.blocking import Proxy, open_dbus_connection
 from jeepney.wrappers import Message, MessageGenerator, new_method_call
@@ -109,10 +108,9 @@ def move(window: QtWidgets.QMainWindow, screen: Screen) -> None:
             response = proxy.list_()[0]
 
             all_windows = json.loads(response)
-            all_normcap_windows = [w for w in all_windows if w["pid"] == os.getpid()]
 
             window_id = next(
-                w["id"] for w in all_normcap_windows if w["title"] == title_id
+                w["id"] for w in all_windows if w["title"] == title_id
             )
 
             response = proxy.move_resize(
